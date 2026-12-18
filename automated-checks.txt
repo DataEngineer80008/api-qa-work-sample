@@ -1,0 +1,13 @@
+test_active (test_mock_api.ContractTests.test_active) ... ok
+test_expired (test_mock_api.ContractTests.test_expired) ... ok
+test_invalid_route (test_mock_api.ContractTests.test_invalid_route) ... ok
+test_invalid_token (test_mock_api.ContractTests.test_invalid_token) ... ok
+test_missing_token (test_mock_api.ContractTests.test_missing_token) ... ok
+test_sql_consistency (test_mock_api.ContractTests.test_sql_consistency) ... ok
+test_unknown_id (test_mock_api.ContractTests.test_unknown_id) ... ok
+test_unsupported_method (test_mock_api.ContractTests.test_unsupported_method) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK
